@@ -4,6 +4,15 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
+numpy = "*"
+pandas = "*"
+seaborn = "*"
+matplotlib = "*"
+scikit-learn = "*"
+crawl4ai = "*"
+beautifulsoup4 = "*"
+flash = "*"
+aiohttp = "*"
 
 [dev-packages]
 
